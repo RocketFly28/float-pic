@@ -73,6 +73,6 @@ CMakeLists.txt        CMake 备选构建配置
 DeepSeek V4.1-flash 1214
 本程序所有代码均由DeepSeek AI生成。
 
-## LISENSE
+## LICENSE
 
 **MIT**：随意使用

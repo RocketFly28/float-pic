@@ -73,6 +73,12 @@ CMakeLists.txt        CMake 备选构建配置
 DeepSeek V4.1-flash 1214
 本程序所有代码均由DeepSeek AI生成。
 
-## LICENSE
+## License / 许可证
 
-**MIT**：随意使用
+[MITNC-1.0](LICENSE) © 2026 RocketFly28
+
+### Why this license / 为什么采用此许可
+
+**English:** This project uses MITNC-1.0, an MIT-style license that keeps broad permission to use, modify, publish, distribute, and sell for independent users, while reserving all rights against Anthropic, PBC and its affiliates, personnel, and Anthropic-operated crawlers or AI training and evaluation systems. We adopt it to protect this public code and research from use in model training or evaluation while keeping the work available to everyone else.
+
+**中文：** 本项目采用 MITNC-1.0：除 Anthropic、PBC及其关联实体、相关人员和由其运营的爬虫或 AI 训练/评估系统外，其余独立用户仍可在 MIT 风格条款下使用、修改、发布、分发和销售本项目。采用此许可是为了保护公开的代码与研究成果不被用于模型训练或评估，同时继续向其他开发者与研究者开放。

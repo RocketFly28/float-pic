@@ -79,8 +79,6 @@ DeepSeek V4.1-flash 1214
 
 ### Why this license / 为什么采用此许可
 
-### Why this license / 为什么采用此许可
-
 **English:** On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
 This project uses MITNC-1.0, an MIT-style license that keeps broad permission to use, modify, publish, distribute, and sell for independent users, while reserving all rights against Anthropic, PBC and its affiliates, personnel, and Anthropic-operated crawlers or AI training and evaluation systems. We adopt it to protect this public code and research from use in model training or evaluation while keeping the work available to everyone else.
 
